@@ -1,0 +1,12 @@
+<mat-toolbar color="primary" class="app-header">
+  <span class="app-title">Student Management System</span>
+  <span class="spacer"></span>
+  <button mat-button routerLink="/students">Students</button>
+  <button mat-raised-button color="accent" routerLink="/students/add">Add Student</button>
+</mat-toolbar>
+
+<main class="main-content">
+  <div class="container">
+    <router-outlet></router-outlet>
+  </div>
+</main>

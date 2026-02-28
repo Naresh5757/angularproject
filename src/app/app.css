@@ -1,0 +1,76 @@
+.app-header {
+    background: rgba(255, 255, 255, 0.85) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    color: #1a202c !important;
+    /* dark slate color for contrast */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 0 2rem;
+}
+
+.app-title {
+    font-weight: 700;
+    font-size: 1.25rem;
+    letter-spacing: -0.5px;
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.spacer {
+    flex: 1 1 auto;
+}
+
+/* Nav Buttons Styling */
+.app-header button[mat-button] {
+    font-weight: 500;
+    color: #4a5568 !important;
+    margin-right: 8px;
+    border-radius: 8px;
+    transition: all 0.2s;
+}
+
+.app-header button[mat-button]:hover {
+    background: rgba(0, 0, 0, 0.04);
+    color: #1a202c !important;
+}
+
+.app-header button[mat-raised-button] {
+    background: linear-gradient(135deg, #3b82f6, #6366f1) !important;
+    color: white !important;
+    font-weight: 600;
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(99, 102, 241, 0.4) !important;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.app-header button[mat-raised-button]:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.6) !important;
+}
+
+.main-content {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.container {
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
